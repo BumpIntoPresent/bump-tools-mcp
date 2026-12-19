@@ -1,0 +1,47 @@
+{
+  "name": "bump-tools",
+  "version": "1.0.0",
+  "description": "16 artist audio DSP tools (LUFS, BPM/Key, release audit, splits, beat chopper, MIDI, promo clips). Free Bump.fm Artist Account required.",
+  "author": {
+    "name": "Bump.fm",
+    "url": "https://bump.fm"
+  },
+  "homepage": "https://tools-bump-fm.vercel.app/mcp",
+  "repository": "https://github.com/BumpIntoPresent/bump-tools-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "music",
+    "audio",
+    "mastering",
+    "lufs",
+    "bpm",
+    "midi",
+    "streamable-http"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Bump.fm Artist Audio Tools",
+    "shortDescription": "16 real audio DSP tools for independent artists",
+    "longDescription": "Measure Spotify/Apple LUFS loudness & true peak, audit masters & collaborator split sheets, tag MP3/WAV metadata, convert lossless WAV, detect BPM & Camelot key, inspect FFT spectrograms & stereo phase, calculate delay/reverb/polyrhythms, map vocal range, slice 9-pad beats, transcribe audio to MIDI, generate voice-led chord progressions, analyze lyric cadence & slant rhymes, find 15s viral hooks, build synced LRC/SRT captions, shift pitch/speed, and trim seamless loops. Free forever with a verified Bump.fm Artist Account.",
+    "developerName": "Bump.fm",
+    "category": "Music & Audio",
+    "capabilities": [
+      "Interactive"
+    ],
+    "websiteURL": "https://tools-bump-fm.vercel.app/mcp",
+    "supportURL": "https://tools-bump-fm.vercel.app/auth.md",
+    "privacyPolicyURL": "https://bump.fm",
+    "defaultPrompt": [
+      "Audit my WAV master for Spotify -14 LUFS loudness and true peak.",
+      "Detect the BPM, musical key, and Camelot code of my song.",
+      "Find the hardest 15-second TikTok hook and generate a collaborator split sheet."
+    ],
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png",
+    "screenshots": [],
+    "brandColor": "#7243EF"
+  }
+}

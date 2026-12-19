@@ -1,0 +1,15 @@
+{
+  "name": "bump-tools",
+  "owner": {
+    "name": "Bump.fm",
+    "email": "hello@bump.fm"
+  },
+  "plugins": [
+    {
+      "name": "bump-tools",
+      "source": "./",
+      "description": "16 artist audio DSP tools (LUFS, BPM/Key, release audit, splits, beat chopper, MIDI, promo clips). Free Bump.fm Artist Account required.",
+      "version": "1.0.0"
+    }
+  ]
+}

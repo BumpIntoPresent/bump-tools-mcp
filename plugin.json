@@ -1,0 +1,26 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "bump-tools",
+  "version": "1.0.0",
+  "description": "16 audio mastering, LUFS, BPM/Key, release audit, split sheet, 9-pad beat chopper, MIDI & promo tools gated by a free Bump.fm Artist Account.",
+  "author": {
+    "name": "Bump.fm",
+    "email": "hello@bump.fm",
+    "url": "https://bump.fm"
+  },
+  "homepage": "https://tools-bump-fm.vercel.app/mcp",
+  "repository": "https://github.com/BumpIntoPresent/bump-tools-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "music",
+    "audio",
+    "mastering",
+    "lufs",
+    "bpm",
+    "midi",
+    "streamable-http",
+    "bump-fm"
+  ]
+}

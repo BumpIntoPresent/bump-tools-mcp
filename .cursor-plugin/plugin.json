@@ -1,0 +1,36 @@
+{
+  "name": "bump-tools",
+  "displayName": "Bump.fm Artist Audio Tools",
+  "version": "1.0.0",
+  "description": "16 artist audio DSP tools (LUFS, BPM/Key, release audit, splits, beat chopper, MIDI, promo clips). Free Bump.fm Artist Account required.",
+  "author": {
+    "name": "Bump.fm",
+    "email": "hello@bump.fm"
+  },
+  "publisher": "BumpIntoPresent",
+  "homepage": "https://tools-bump-fm.vercel.app/mcp",
+  "repository": "https://github.com/BumpIntoPresent/bump-tools-mcp",
+  "license": "MIT",
+  "logo": "assets/icon.png",
+  "category": "media",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "music",
+    "audio",
+    "mastering",
+    "lufs",
+    "bpm",
+    "midi",
+    "streamable-http"
+  ],
+  "tags": [
+    "mcp",
+    "music",
+    "audio",
+    "mastering",
+    "midi"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}
