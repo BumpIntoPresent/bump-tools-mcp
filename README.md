@@ -1,6 +1,6 @@
 # Bump.fm Artist Audio Tools MCP (`tools.bump.fm`)
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-7243ef.svg)](LICENSE)
+[![Official MCP Registry](https://img.shields.io/badge/Official_MCP_Registry-Live-7243ef)](https://registry.modelcontextprotocol.io/v0.1/servers?search=tools-bump-fm) [![Listed on MCPMails Open Directory](https://mcpmails.com/directory/badge/bump-fm-artist-audio-tools-mcp.svg)](https://mcpmails.com/directory/bump-fm-artist-audio-tools-mcp) [![License: MIT](https://img.shields.io/badge/License-MIT-7243ef.svg)](LICENSE)
 
 ![Bump Tools](assets/og-image.png)
 
