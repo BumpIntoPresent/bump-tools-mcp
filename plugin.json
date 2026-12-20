@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "bump-tools",
-  "version": "1.0.0",
-  "description": "16 audio mastering, LUFS, BPM/Key, release audit, split sheet, 9-pad beat chopper, MIDI & promo tools gated by a free Bump.fm Artist Account.",
+  "version": "2.0.0",
+  "description": "30 non-AI audio mastering, royalty CSV audit, mix QC, DJ/live rig, hardware physics, MIDI & promo tools gated by a free Bump.fm Artist Account.",
   "author": {
     "name": "Bump.fm",
     "email": "hello@bump.fm",

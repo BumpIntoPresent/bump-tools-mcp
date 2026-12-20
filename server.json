@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.BumpIntoPresent/bump-tools",
-  "title": "Bump.fm Artist Audio Tools MCP",
-  "description": "16 artist audio DSP tools (LUFS, BPM/Key, splits, MIDI, beat chopper). Free Bump.fm Artist Account.",
-  "version": "1.0.0",
+  "title": "Bump.fm Artist Audio & Rig Tools MCP",
+  "description": "30 artist audio DSP, royalty CSV audit, mix QC, DJ XML & hardware tools. Free Bump.fm Artist Account.",
+  "version": "2.0.0",
   "websiteUrl": "https://tools-bump-fm.vercel.app/mcp",
   "icons": [
     {

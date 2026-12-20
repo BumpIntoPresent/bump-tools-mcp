@@ -1,7 +1,7 @@
 {
   "name": "bump-tools",
-  "version": "1.0.0",
-  "description": "16 artist audio DSP tools (LUFS, BPM/Key, release audit, splits, beat chopper, MIDI, promo clips). Free Bump.fm Artist Account required.",
+  "version": "2.0.0",
+  "description": "30 artist audio DSP, royalty CSV audit, mix QC, DJ XML, rig physics & promo tools. Free Bump.fm Artist Account required.",
   "author": {
     "name": "Bump.fm",
     "url": "https://bump.fm"
@@ -24,8 +24,8 @@
   "mcpServers": "./.mcp.json",
   "interface": {
     "displayName": "Bump.fm Artist Audio Tools",
-    "shortDescription": "16 real audio DSP tools for independent artists",
-    "longDescription": "Measure Spotify/Apple LUFS loudness & true peak, audit masters & collaborator split sheets, tag MP3/WAV metadata, convert lossless WAV, detect BPM & Camelot key, inspect FFT spectrograms & stereo phase, calculate delay/reverb/polyrhythms, map vocal range, slice 9-pad beats, transcribe audio to MIDI, generate voice-led chord progressions, analyze lyric cadence & slant rhymes, find 15s viral hooks, build synced LRC/SRT captions, shift pitch/speed, and trim seamless loops. Free forever with a verified Bump.fm Artist Account.",
+    "shortDescription": "30 real audio DSP, royalty & hardware tools for artists",
+    "longDescription": "Audit DistroKid/CD Baby/TuneCore royalty CSVs, detect Spotify bot spikes, simulate mix translation & REW room modes, suppress spectral harshness dynamically, deduplicate sample folders, analyze uncompressed vocal pitch & vibrato, slow/loop tabs, convert Rekordbox/Traktor/VDJ DJ libraries, normalize live backing & click cues, validate pedalboard PSUs & multi-scale string tension, decode 15-brand instrument serials, audit DAW .als/.rpp plugin DRM longevity, plus LUFS, BPM/Key, splits, 9-pad beats, MIDI & 15s viral hooks. Free forever with a verified Bump.fm Artist Account.",
     "developerName": "Bump.fm",
     "category": "Music & Audio",
     "capabilities": [

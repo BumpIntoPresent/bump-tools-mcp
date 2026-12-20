@@ -1,8 +1,8 @@
 {
   "name": "bump-tools",
   "displayName": "Bump.fm Artist Audio Tools",
-  "version": "1.0.0",
-  "description": "16 artist audio DSP tools (LUFS, BPM/Key, release audit, splits, beat chopper, MIDI, promo clips). Free Bump.fm Artist Account required.",
+  "version": "2.0.0",
+  "description": "30 artist audio DSP, royalty CSV audit, mix QC, DJ XML, rig physics & promo tools. Free Bump.fm Artist Account required.",
   "author": {
     "name": "Bump.fm",
     "email": "hello@bump.fm"
