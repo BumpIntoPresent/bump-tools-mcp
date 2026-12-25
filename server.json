@@ -1,10 +1,10 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.BumpIntoPresent/bump-tools",
+  "name": "fm.bump.tools/bump-tools",
   "title": "Bump.fm Artist Audio & Rig Tools MCP",
-  "description": "30 artist audio DSP, royalty CSV audit, mix QC, DJ XML & hardware tools. Free Bump.fm Artist Account.",
-  "version": "2.0.0",
-  "websiteUrl": "https://tools-bump-fm.vercel.app/mcp",
+  "description": "36 artist audio DSP, mastering, royalty, stem, DJ & hardware tools. Free Bump.fm Artist Account.",
+  "version": "3.1.0",
+  "websiteUrl": "https://tools.bump.fm/mcp",
   "icons": [
     {
       "src": "https://raw.githubusercontent.com/BumpIntoPresent/bump-tools-mcp/main/assets/icon.png",
@@ -28,7 +28,7 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://tools-bump-fm.vercel.app/api/mcp"
+      "url": "https://tools.bump.fm/api/mcp"
     }
   ]
 }

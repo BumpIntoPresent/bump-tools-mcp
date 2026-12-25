@@ -2,7 +2,7 @@
   "mcpServers": {
     "bump-tools": {
       "type": "http",
-      "url": "https://tools-bump-fm.vercel.app/api/mcp"
+      "url": "https://tools.bump.fm/api/mcp"
     }
   }
 }

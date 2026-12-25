@@ -1,0 +1,10 @@
+startCommand:
+  type: http
+  url: https://tools.bump.fm/api/mcp
+  configSchema:
+    type: object
+    properties:
+      bearerToken:
+        type: string
+        title: Bump.fm Artist MCP Bearer Token
+        description: Free token from https://tools.bump.fm/mcp after creating a free Bump.fm Artist Account at https://bumpstart.bump.fm/submit (optional when using OAuth 2.1).

@@ -1,14 +1,14 @@
 {
   "name": "bump-tools",
-  "displayName": "Bump.fm Artist Audio Tools",
-  "version": "2.0.0",
-  "description": "30 artist audio DSP, royalty CSV audit, mix QC, DJ XML, rig physics & promo tools. Free Bump.fm Artist Account required.",
+  "displayName": "Bump.fm Artist Audio & Rig Tools (36 Tools)",
+  "version": "3.1.0",
+  "description": "All 36 artist audio DSP, mastering, cover art, stem prep, royalty audit, mix QC, DJ/live rig, tuner & hardware tools. Free Bump.fm Artist Account required.",
   "author": {
     "name": "Bump.fm",
     "email": "hello@bump.fm"
   },
   "publisher": "BumpIntoPresent",
-  "homepage": "https://tools-bump-fm.vercel.app/mcp",
+  "homepage": "https://tools.bump.fm/mcp",
   "repository": "https://github.com/BumpIntoPresent/bump-tools-mcp",
   "license": "MIT",
   "logo": "assets/icon.png",
@@ -16,12 +16,15 @@
   "keywords": [
     "mcp",
     "mcp-server",
+    "agent-skills",
     "music",
     "audio",
     "mastering",
     "lufs",
+    "stems",
     "bpm",
     "midi",
+    "tuner",
     "streamable-http"
   ],
   "tags": [

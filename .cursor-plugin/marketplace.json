@@ -8,8 +8,8 @@
     {
       "name": "bump-tools",
       "source": "./",
-      "description": "30 artist audio DSP, royalty CSV audit, mix QC, DJ XML, rig physics & promo tools. Free Bump.fm Artist Account required.",
-      "version": "2.0.0"
+      "description": "All 36 artist audio DSP, mastering, cover art, stem prep, royalty audit, mix QC, DJ/live rig, tuner & hardware tools. Free Bump.fm Artist Account required.",
+      "version": "3.1.0"
     }
   ]
 }
