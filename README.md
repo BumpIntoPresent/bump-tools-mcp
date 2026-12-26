@@ -14,6 +14,7 @@
   <a href="https://skills.sh"><img src="https://img.shields.io/badge/Agent_Skills-8_Modular_Packs-111114?style=flat-square" alt="8 Agent Skills" /></a>
   <a href="https://mcpmails.com/directory/bump-tools"><img src="https://mcpmails.com/directory/badge/bump-tools.svg" alt="Listed on MCPMails Open Directory" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue?style=flat-square" alt="MIT License" /></a>
+  <a href="https://www.tensorblock.co/mcp/servers/github-bumpintopresent-bump-tools-mcp-26a80682"><img src="https://mcp-index.tensorblock.co/v1/servers/github-bumpintopresent-bump-tools-mcp-26a80682/badge.svg" alt="Indexed on TensorBlock MCP Index" /></a>
 </p>
 
 ---
